@@ -1,0 +1,42 @@
+
+SEO check: https://sugarlandgutterpros.shop  pages crawled: 29
+warn [sitemap] all lastmod identical
+warn [content] /contact/ thin (237 words)
+warn [content] /privacy/ thin (133 words)
+warn [content] /sitemap/ thin (248 words)
+warn [cannibal] / vs /sitemap/ share 45% phrases
+warn [cannibal] /services/gutter-cleaning/ vs /sitemap/ share 46% phrases
+warn [cannibal] /services/gutter-installation/ vs /sitemap/ share 46% phrases
+warn [cannibal] /services/gutter-repair/ vs /sitemap/ share 46% phrases
+warn [cannibal] /locations/sugar-land/gutter-cleaning-sugar-land/ vs /locations/sugar-land/gutter-installation-sugar-land/ share 50% phrases
+warn [cannibal] /locations/sugar-land/gutter-cleaning-sugar-land/ vs /locations/sugar-land/gutter-repair-sugar-land/ share 50% phrases
+warn [cannibal] /locations/sugar-land/gutter-cleaning-sugar-land/ vs /locations/stafford/gutter-cleaning-stafford/ share 42% phrases
+warn [cannibal] /locations/sugar-land/gutter-cleaning-sugar-land/ vs /locations/missouri-city/gutter-cleaning-missouri-city/ share 42% phrases
+warn [cannibal] /locations/sugar-land/gutter-cleaning-sugar-land/ vs /sitemap/ share 41% phrases
+warn [cannibal] /locations/sugar-land/gutter-installation-sugar-land/ vs /locations/sugar-land/gutter-repair-sugar-land/ share 51% phrases
+warn [cannibal] /locations/sugar-land/gutter-installation-sugar-land/ vs /locations/missouri-city/gutter-installation-missouri-city/ share 41% phrases
+warn [cannibal] /locations/sugar-land/gutter-repair-sugar-land/ vs /locations/stafford/gutter-repair-stafford/ share 41% phrases
+warn [cannibal] /locations/sugar-land/gutter-repair-sugar-land/ vs /locations/missouri-city/gutter-repair-missouri-city/ share 42% phrases
+warn [cannibal] /locations/sugar-land/gutter-repair-sugar-land/ vs /sitemap/ share 40% phrases
+warn [cannibal] /locations/stafford/ vs /locations/stafford/gutter-cleaning-stafford/ share 42% phrases
+warn [cannibal] /locations/stafford/ vs /locations/stafford/gutter-installation-stafford/ share 42% phrases
+warn [cannibal] /locations/stafford/ vs /locations/stafford/gutter-repair-stafford/ share 42% phrases
+warn [cannibal] /locations/stafford/gutter-cleaning-stafford/ vs /locations/stafford/gutter-installation-stafford/ share 49% phrases
+warn [cannibal] /locations/stafford/gutter-cleaning-stafford/ vs /locations/stafford/gutter-repair-stafford/ share 50% phrases
+warn [cannibal] /locations/stafford/gutter-cleaning-stafford/ vs /locations/missouri-city/gutter-cleaning-missouri-city/ share 41% phrases
+warn [cannibal] /locations/stafford/gutter-cleaning-stafford/ vs /sitemap/ share 40% phrases
+warn [cannibal] /locations/stafford/gutter-installation-stafford/ vs /locations/stafford/gutter-repair-stafford/ share 50% phrases
+warn [cannibal] /locations/stafford/gutter-installation-stafford/ vs /locations/missouri-city/gutter-installation-missouri-city/ share 40% phrases
+warn [cannibal] /locations/stafford/gutter-repair-stafford/ vs /locations/missouri-city/gutter-repair-missouri-city/ share 41% phrases
+warn [cannibal] /locations/missouri-city/ vs /locations/missouri-city/gutter-cleaning-missouri-city/ share 41% phrases
+warn [cannibal] /locations/missouri-city/ vs /locations/missouri-city/gutter-installation-missouri-city/ share 41% phrases
+warn [cannibal] /locations/missouri-city/ vs /locations/missouri-city/gutter-repair-missouri-city/ share 41% phrases
+warn [cannibal] /locations/missouri-city/gutter-cleaning-missouri-city/ vs /locations/missouri-city/gutter-installation-missouri-city/ share 49% phrases
+warn [cannibal] /locations/missouri-city/gutter-cleaning-missouri-city/ vs /locations/missouri-city/gutter-repair-missouri-city/ share 50% phrases
+warn [cannibal] /locations/missouri-city/gutter-cleaning-missouri-city/ vs /sitemap/ share 41% phrases
+warn [cannibal] /locations/missouri-city/gutter-installation-missouri-city/ vs /locations/missouri-city/gutter-repair-missouri-city/ share 49% phrases
+warn [cannibal] /locations/missouri-city/gutter-repair-missouri-city/ vs /sitemap/ share 41% phrases
+warn [cannibal] /blog/gutter-overflow-where-to-start/ vs /sitemap/ share 40% phrases
+warn [cannibal] /blog/questions-before-gutter-service/ vs /sitemap/ share 40% phrases
+
+0 BLOCK failures, 38 warnings

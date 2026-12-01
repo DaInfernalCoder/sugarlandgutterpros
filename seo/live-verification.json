@@ -1,0 +1,23 @@
+{
+  "http://sugarlandgutterpros.shop/": [
+    301,
+    "https://sugarlandgutterpros.shop/?seo-check=1"
+  ],
+  "http://www.sugarlandgutterpros.shop/": [
+    301,
+    "https://sugarlandgutterpros.shop/?seo-check=1"
+  ],
+  "https://www.sugarlandgutterpros.shop/": [
+    301,
+    "https://sugarlandgutterpros.shop/?seo-check=1"
+  ],
+  "booking": {
+    "status": 200,
+    "h1": [
+      "Sugar Land Gutter Pros"
+    ]
+  },
+  "pages": 29,
+  "redirects": 37,
+  "errors": []
+}
