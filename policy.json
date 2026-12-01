@@ -7,18 +7,583 @@
         "source": "/(.*)",
         "headers": [
           {
+            "key": "Strict-Transport-Security",
+            "value": "max-age=31536000; includeSubDomains"
+          },
+          {
             "key": "X-Content-Type-Options",
             "value": "nosniff"
+          },
+          {
+            "key": "X-Frame-Options",
+            "value": "DENY"
           },
           {
             "key": "Referrer-Policy",
             "value": "strict-origin-when-cross-origin"
           },
           {
-            "key": "X-Frame-Options",
-            "value": "SAMEORIGIN"
+            "key": "Content-Security-Policy",
+            "value": "default-src 'self'; script-src 'self' 'unsafe-inline' https://static.cloudflareinsights.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self' https://cloudflareinsights.com; media-src 'self'; object-src 'none'; base-uri 'self'; frame-ancestors 'none'; form-action 'self'; upgrade-insecure-requests"
           }
         ]
+      }
+    ],
+    "redirects": [
+      {
+        "source": "/services/gutter-guards/",
+        "destination": "/services/gutter-cleaning/#gutter-guards",
+        "statusCode": 301
+      },
+      {
+        "source": "/services/gutter-guards",
+        "destination": "/services/gutter-cleaning/#gutter-guards",
+        "statusCode": 301
+      },
+      {
+        "source": "/services/gutter-guards/index.html",
+        "destination": "/services/gutter-cleaning/#gutter-guards",
+        "statusCode": 301
+      },
+      {
+        "source": "/services/downspouts/",
+        "destination": "/services/gutter-repair/#downspouts",
+        "statusCode": 301
+      },
+      {
+        "source": "/services/downspouts",
+        "destination": "/services/gutter-repair/#downspouts",
+        "statusCode": 301
+      },
+      {
+        "source": "/services/downspouts/index.html",
+        "destination": "/services/gutter-repair/#downspouts",
+        "statusCode": 301
+      },
+      {
+        "source": "/services/seamless-gutters/",
+        "destination": "/services/gutter-installation/#seamless-gutters",
+        "statusCode": 301
+      },
+      {
+        "source": "/services/seamless-gutters",
+        "destination": "/services/gutter-installation/#seamless-gutters",
+        "statusCode": 301
+      },
+      {
+        "source": "/services/seamless-gutters/index.html",
+        "destination": "/services/gutter-installation/#seamless-gutters",
+        "statusCode": 301
+      },
+      {
+        "source": "/services/gutter-replacement/",
+        "destination": "/services/gutter-installation/#gutter-replacement",
+        "statusCode": 301
+      },
+      {
+        "source": "/services/gutter-replacement",
+        "destination": "/services/gutter-installation/#gutter-replacement",
+        "statusCode": 301
+      },
+      {
+        "source": "/services/gutter-replacement/index.html",
+        "destination": "/services/gutter-installation/#gutter-replacement",
+        "statusCode": 301
+      },
+      {
+        "source": "/services/5-inch-gutters/",
+        "destination": "/services/gutter-installation/#5-inch-gutters",
+        "statusCode": 301
+      },
+      {
+        "source": "/services/5-inch-gutters",
+        "destination": "/services/gutter-installation/#5-inch-gutters",
+        "statusCode": 301
+      },
+      {
+        "source": "/services/5-inch-gutters/index.html",
+        "destination": "/services/gutter-installation/#5-inch-gutters",
+        "statusCode": 301
+      },
+      {
+        "source": "/services/6-inch-gutters/",
+        "destination": "/services/gutter-installation/#6-inch-gutters",
+        "statusCode": 301
+      },
+      {
+        "source": "/services/6-inch-gutters",
+        "destination": "/services/gutter-installation/#6-inch-gutters",
+        "statusCode": 301
+      },
+      {
+        "source": "/services/6-inch-gutters/index.html",
+        "destination": "/services/gutter-installation/#6-inch-gutters",
+        "statusCode": 301
+      },
+      {
+        "source": "/services/residential-gutters/",
+        "destination": "/services/gutter-installation/#residential-gutters",
+        "statusCode": 301
+      },
+      {
+        "source": "/services/residential-gutters",
+        "destination": "/services/gutter-installation/#residential-gutters",
+        "statusCode": 301
+      },
+      {
+        "source": "/services/residential-gutters/index.html",
+        "destination": "/services/gutter-installation/#residential-gutters",
+        "statusCode": 301
+      },
+      {
+        "source": "/services/commercial-gutters/",
+        "destination": "/services/gutter-installation/#commercial-gutters",
+        "statusCode": 301
+      },
+      {
+        "source": "/services/commercial-gutters",
+        "destination": "/services/gutter-installation/#commercial-gutters",
+        "statusCode": 301
+      },
+      {
+        "source": "/services/commercial-gutters/index.html",
+        "destination": "/services/gutter-installation/#commercial-gutters",
+        "statusCode": 301
+      },
+      {
+        "source": "/areas/stafford/",
+        "destination": "/locations/stafford/",
+        "statusCode": 301
+      },
+      {
+        "source": "/areas/stafford",
+        "destination": "/locations/stafford/",
+        "statusCode": 301
+      },
+      {
+        "source": "/areas/stafford/index.html",
+        "destination": "/locations/stafford/",
+        "statusCode": 301
+      },
+      {
+        "source": "/areas/missouri-city/",
+        "destination": "/locations/missouri-city/",
+        "statusCode": 301
+      },
+      {
+        "source": "/areas/missouri-city",
+        "destination": "/locations/missouri-city/",
+        "statusCode": 301
+      },
+      {
+        "source": "/areas/missouri-city/index.html",
+        "destination": "/locations/missouri-city/",
+        "statusCode": 301
+      },
+      {
+        "source": "/areas/meadows-place/",
+        "destination": "/locations/#meadows-place",
+        "statusCode": 301
+      },
+      {
+        "source": "/areas/meadows-place",
+        "destination": "/locations/#meadows-place",
+        "statusCode": 301
+      },
+      {
+        "source": "/areas/meadows-place/index.html",
+        "destination": "/locations/#meadows-place",
+        "statusCode": 301
+      },
+      {
+        "source": "/areas/houston/",
+        "destination": "/locations/#houston",
+        "statusCode": 301
+      },
+      {
+        "source": "/areas/houston",
+        "destination": "/locations/#houston",
+        "statusCode": 301
+      },
+      {
+        "source": "/areas/houston/index.html",
+        "destination": "/locations/#houston",
+        "statusCode": 301
+      },
+      {
+        "source": "/areas/thompsons/",
+        "destination": "/locations/#thompsons",
+        "statusCode": 301
+      },
+      {
+        "source": "/areas/thompsons",
+        "destination": "/locations/#thompsons",
+        "statusCode": 301
+      },
+      {
+        "source": "/areas/thompsons/index.html",
+        "destination": "/locations/#thompsons",
+        "statusCode": 301
+      },
+      {
+        "source": "/areas/richmond/",
+        "destination": "/locations/#richmond",
+        "statusCode": 301
+      },
+      {
+        "source": "/areas/richmond",
+        "destination": "/locations/#richmond",
+        "statusCode": 301
+      },
+      {
+        "source": "/areas/richmond/index.html",
+        "destination": "/locations/#richmond",
+        "statusCode": 301
+      },
+      {
+        "source": "/areas/rosenberg/",
+        "destination": "/locations/#rosenberg",
+        "statusCode": 301
+      },
+      {
+        "source": "/areas/rosenberg",
+        "destination": "/locations/#rosenberg",
+        "statusCode": 301
+      },
+      {
+        "source": "/areas/rosenberg/index.html",
+        "destination": "/locations/#rosenberg",
+        "statusCode": 301
+      },
+      {
+        "source": "/areas/pearland/",
+        "destination": "/locations/#pearland",
+        "statusCode": 301
+      },
+      {
+        "source": "/areas/pearland",
+        "destination": "/locations/#pearland",
+        "statusCode": 301
+      },
+      {
+        "source": "/areas/pearland/index.html",
+        "destination": "/locations/#pearland",
+        "statusCode": 301
+      },
+      {
+        "source": "/areas/katy/",
+        "destination": "/locations/#katy",
+        "statusCode": 301
+      },
+      {
+        "source": "/areas/katy",
+        "destination": "/locations/#katy",
+        "statusCode": 301
+      },
+      {
+        "source": "/areas/katy/index.html",
+        "destination": "/locations/#katy",
+        "statusCode": 301
+      },
+      {
+        "source": "/areas/new-territory/",
+        "destination": "/locations/#new-territory",
+        "statusCode": 301
+      },
+      {
+        "source": "/areas/new-territory",
+        "destination": "/locations/#new-territory",
+        "statusCode": 301
+      },
+      {
+        "source": "/areas/new-territory/index.html",
+        "destination": "/locations/#new-territory",
+        "statusCode": 301
+      },
+      {
+        "source": "/areas/greatwood/",
+        "destination": "/locations/#greatwood",
+        "statusCode": 301
+      },
+      {
+        "source": "/areas/greatwood",
+        "destination": "/locations/#greatwood",
+        "statusCode": 301
+      },
+      {
+        "source": "/areas/greatwood/index.html",
+        "destination": "/locations/#greatwood",
+        "statusCode": 301
+      },
+      {
+        "source": "/areas/first-colony/",
+        "destination": "/locations/#first-colony",
+        "statusCode": 301
+      },
+      {
+        "source": "/areas/first-colony",
+        "destination": "/locations/#first-colony",
+        "statusCode": 301
+      },
+      {
+        "source": "/areas/first-colony/index.html",
+        "destination": "/locations/#first-colony",
+        "statusCode": 301
+      },
+      {
+        "source": "/areas/telfair/",
+        "destination": "/locations/#telfair",
+        "statusCode": 301
+      },
+      {
+        "source": "/areas/telfair",
+        "destination": "/locations/#telfair",
+        "statusCode": 301
+      },
+      {
+        "source": "/areas/telfair/index.html",
+        "destination": "/locations/#telfair",
+        "statusCode": 301
+      },
+      {
+        "source": "/areas/riverstone/",
+        "destination": "/locations/#riverstone",
+        "statusCode": 301
+      },
+      {
+        "source": "/areas/riverstone",
+        "destination": "/locations/#riverstone",
+        "statusCode": 301
+      },
+      {
+        "source": "/areas/riverstone/index.html",
+        "destination": "/locations/#riverstone",
+        "statusCode": 301
+      },
+      {
+        "source": "/areas/sienna/",
+        "destination": "/locations/#sienna",
+        "statusCode": 301
+      },
+      {
+        "source": "/areas/sienna",
+        "destination": "/locations/#sienna",
+        "statusCode": 301
+      },
+      {
+        "source": "/areas/sienna/index.html",
+        "destination": "/locations/#sienna",
+        "statusCode": 301
+      },
+      {
+        "source": "/areas/four-corners/",
+        "destination": "/locations/#four-corners",
+        "statusCode": 301
+      },
+      {
+        "source": "/areas/four-corners",
+        "destination": "/locations/#four-corners",
+        "statusCode": 301
+      },
+      {
+        "source": "/areas/four-corners/index.html",
+        "destination": "/locations/#four-corners",
+        "statusCode": 301
+      },
+      {
+        "source": "/areas/mission-bend/",
+        "destination": "/locations/#mission-bend",
+        "statusCode": 301
+      },
+      {
+        "source": "/areas/mission-bend",
+        "destination": "/locations/#mission-bend",
+        "statusCode": 301
+      },
+      {
+        "source": "/areas/mission-bend/index.html",
+        "destination": "/locations/#mission-bend",
+        "statusCode": 301
+      },
+      {
+        "source": "/areas/aliana/",
+        "destination": "/locations/#aliana",
+        "statusCode": 301
+      },
+      {
+        "source": "/areas/aliana",
+        "destination": "/locations/#aliana",
+        "statusCode": 301
+      },
+      {
+        "source": "/areas/aliana/index.html",
+        "destination": "/locations/#aliana",
+        "statusCode": 301
+      },
+      {
+        "source": "/areas/pecan-grove/",
+        "destination": "/locations/#pecan-grove",
+        "statusCode": 301
+      },
+      {
+        "source": "/areas/pecan-grove",
+        "destination": "/locations/#pecan-grove",
+        "statusCode": 301
+      },
+      {
+        "source": "/areas/pecan-grove/index.html",
+        "destination": "/locations/#pecan-grove",
+        "statusCode": 301
+      },
+      {
+        "source": "/areas/cinco-ranch/",
+        "destination": "/locations/#cinco-ranch",
+        "statusCode": 301
+      },
+      {
+        "source": "/areas/cinco-ranch",
+        "destination": "/locations/#cinco-ranch",
+        "statusCode": 301
+      },
+      {
+        "source": "/areas/cinco-ranch/index.html",
+        "destination": "/locations/#cinco-ranch",
+        "statusCode": 301
+      },
+      {
+        "source": "/areas/fulshear/",
+        "destination": "/locations/#fulshear",
+        "statusCode": 301
+      },
+      {
+        "source": "/areas/fulshear",
+        "destination": "/locations/#fulshear",
+        "statusCode": 301
+      },
+      {
+        "source": "/areas/fulshear/index.html",
+        "destination": "/locations/#fulshear",
+        "statusCode": 301
+      },
+      {
+        "source": "/areas/fresno/",
+        "destination": "/locations/#fresno",
+        "statusCode": 301
+      },
+      {
+        "source": "/areas/fresno",
+        "destination": "/locations/#fresno",
+        "statusCode": 301
+      },
+      {
+        "source": "/areas/fresno/index.html",
+        "destination": "/locations/#fresno",
+        "statusCode": 301
+      },
+      {
+        "source": "/areas/arcola/",
+        "destination": "/locations/#arcola",
+        "statusCode": 301
+      },
+      {
+        "source": "/areas/arcola",
+        "destination": "/locations/#arcola",
+        "statusCode": 301
+      },
+      {
+        "source": "/areas/arcola/index.html",
+        "destination": "/locations/#arcola",
+        "statusCode": 301
+      },
+      {
+        "source": "/areas/needville/",
+        "destination": "/locations/#needville",
+        "statusCode": 301
+      },
+      {
+        "source": "/areas/needville",
+        "destination": "/locations/#needville",
+        "statusCode": 301
+      },
+      {
+        "source": "/areas/needville/index.html",
+        "destination": "/locations/#needville",
+        "statusCode": 301
+      },
+      {
+        "source": "/areas/booth/",
+        "destination": "/locations/#booth",
+        "statusCode": 301
+      },
+      {
+        "source": "/areas/booth",
+        "destination": "/locations/#booth",
+        "statusCode": 301
+      },
+      {
+        "source": "/areas/booth/index.html",
+        "destination": "/locations/#booth",
+        "statusCode": 301
+      },
+      {
+        "source": "/areas/simonton/",
+        "destination": "/locations/#simonton",
+        "statusCode": 301
+      },
+      {
+        "source": "/areas/simonton",
+        "destination": "/locations/#simonton",
+        "statusCode": 301
+      },
+      {
+        "source": "/areas/simonton/index.html",
+        "destination": "/locations/#simonton",
+        "statusCode": 301
+      },
+      {
+        "source": "/areas/beasley/",
+        "destination": "/locations/#beasley",
+        "statusCode": 301
+      },
+      {
+        "source": "/areas/beasley",
+        "destination": "/locations/#beasley",
+        "statusCode": 301
+      },
+      {
+        "source": "/areas/beasley/index.html",
+        "destination": "/locations/#beasley",
+        "statusCode": 301
+      },
+      {
+        "source": "/areas/orchard/",
+        "destination": "/locations/#orchard",
+        "statusCode": 301
+      },
+      {
+        "source": "/areas/orchard",
+        "destination": "/locations/#orchard",
+        "statusCode": 301
+      },
+      {
+        "source": "/areas/orchard/index.html",
+        "destination": "/locations/#orchard",
+        "statusCode": 301
+      },
+      {
+        "source": "/areas/",
+        "destination": "/locations/",
+        "statusCode": 301
+      },
+      {
+        "source": "/areas",
+        "destination": "/locations/",
+        "statusCode": 301
+      },
+      {
+        "source": "/areas/index.html",
+        "destination": "/locations/",
+        "statusCode": 301
       }
     ]
   },
@@ -41,35 +606,6 @@
   "files": [
     "/about/index.html",
     "/apple-touch-icon.png",
-    "/areas/aliana/index.html",
-    "/areas/arcola/index.html",
-    "/areas/beasley/index.html",
-    "/areas/booth/index.html",
-    "/areas/cinco-ranch/index.html",
-    "/areas/first-colony/index.html",
-    "/areas/four-corners/index.html",
-    "/areas/fresno/index.html",
-    "/areas/fulshear/index.html",
-    "/areas/greatwood/index.html",
-    "/areas/houston/index.html",
-    "/areas/index.html",
-    "/areas/katy/index.html",
-    "/areas/meadows-place/index.html",
-    "/areas/mission-bend/index.html",
-    "/areas/missouri-city/index.html",
-    "/areas/needville/index.html",
-    "/areas/new-territory/index.html",
-    "/areas/orchard/index.html",
-    "/areas/pearland/index.html",
-    "/areas/pecan-grove/index.html",
-    "/areas/richmond/index.html",
-    "/areas/riverstone/index.html",
-    "/areas/rosenberg/index.html",
-    "/areas/sienna/index.html",
-    "/areas/simonton/index.html",
-    "/areas/stafford/index.html",
-    "/areas/telfair/index.html",
-    "/areas/thompsons/index.html",
     "/assets/brick-1200.webp",
     "/assets/brick-640.webp",
     "/assets/brick.jpg",
@@ -82,31 +618,45 @@
     "/assets/pour-1200.webp",
     "/assets/pour-640.webp",
     "/assets/pour.jpg",
+    "/assets/seo.css",
     "/assets/site.css",
     "/assets/site.js",
     "/assets/spout-1200.webp",
     "/assets/spout-640.webp",
     "/assets/spout.jpg",
+    "/blog/compare-gutter-installation-estimates/index.html",
+    "/blog/gutter-overflow-where-to-start/index.html",
+    "/blog/index.html",
+    "/blog/questions-before-gutter-service/index.html",
+    "/c4e8cd24913a43df400c4880bf44ccf9.txt",
     "/contact/index.html",
+    "/faq/index.html",
     "/favicon-192.png",
     "/favicon-96.png",
     "/favicon.ico",
+    "/gallery/index.html",
     "/index.html",
+    "/llms.txt",
+    "/locations/index.html",
+    "/locations/missouri-city/gutter-cleaning-missouri-city/index.html",
+    "/locations/missouri-city/gutter-installation-missouri-city/index.html",
+    "/locations/missouri-city/gutter-repair-missouri-city/index.html",
+    "/locations/missouri-city/index.html",
+    "/locations/stafford/gutter-cleaning-stafford/index.html",
+    "/locations/stafford/gutter-installation-stafford/index.html",
+    "/locations/stafford/gutter-repair-stafford/index.html",
+    "/locations/stafford/index.html",
+    "/locations/sugar-land/gutter-cleaning-sugar-land/index.html",
+    "/locations/sugar-land/gutter-installation-sugar-land/index.html",
+    "/locations/sugar-land/gutter-repair-sugar-land/index.html",
+    "/locations/sugar-land/index.html",
     "/privacy/index.html",
+    "/reviews/index.html",
     "/robots.txt",
-    "/services/5-inch-gutters/index.html",
-    "/services/6-inch-gutters/index.html",
-    "/services/commercial-gutters/index.html",
-    "/services/downspouts/index.html",
     "/services/gutter-cleaning/index.html",
-    "/services/gutter-guards/index.html",
     "/services/gutter-installation/index.html",
     "/services/gutter-repair/index.html",
-    "/services/gutter-replacement/index.html",
     "/services/index.html",
-    "/services/residential-gutters/index.html",
-    "/services/seamless-gutters/index.html",
-    "/site-config.json",
     "/sitemap.xml",
     "/sitemap/index.html"
   ]
